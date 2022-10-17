@@ -6,7 +6,8 @@
     "exp": "Educación",
     "projects": "Proyectos",
     "skills": "Habilidades",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "changeLanguage": "Change to:"
   },
   "intro": {
     "myname": "Hola, mi nombre es:",
@@ -105,10 +106,10 @@
   },
   "skills": {
     "title": "Habilidades",
-    "description": "Siempre estoy mejorando mis habilidades de programación. Estoy interesado en trabajar como Data Scientist a futuro y actualmente estoy aprendiendo Machine Learning. Estas son algunas habilidades que tengo:",
+    "description": "Siempre estoy mejorando mis habilidades de programación de manera constante, cada tecnología que aprendo la pongo en practica mediante proyectos. Estas son algunas habilidades que tengo:",
     "front": "He estado trabajando por 2 años con estas tecnologías. Puedo hacer aplicaciones web funcionales con un diseño personalizado y responsive.",
     "back": "He estado trabajando con estos durante 1 año. Soy bueno en las consultas SQL.",
-    "extra": "Hay algunas tecnologías con las que he estado trabajando, estas son para las áreas de Blockchain y Machile Learning, y también C++ el cual mi primer lenguaje de programación."
+    "extra": "Estas son algunas tecnologías con las que he estado trabajando más allá del desarrollo web."
   },
   "contact": {
     "title": "Contacto",

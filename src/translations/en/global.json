@@ -6,7 +6,8 @@
     "exp": "Education",
     "projects": "Projects",
     "skills": "Skills",
-    "contact": "Contact"
+    "contact": "Contact",
+    "changeLanguage": "Cambia a:"
   },
   "intro": {
     "myname": "Hi, my name is:",
@@ -105,7 +106,7 @@
   },
   "skills": {
     "title": "Skills",
-    "description": "I'm always improving my programming skills. I'm interested in working as Data Scientist for the future and currently I'm learning about Machine Learning. These are some skills that I have:",
+    "description": "I am always improving my programming skills, every technology I learn I put into practice through projects. These are some skills I have:",
     "front": "I've been working with these technologies for the past 2 years. I'm able to do personalized and functional responsive web-apps.",
     "back": "I've been working with these technologies for around 1 year. I'm good at SQL queries.",
     "extra": "There are some technologies I've been working with beyond the web development."

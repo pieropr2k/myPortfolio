@@ -17,7 +17,9 @@ const programmingSkills = [
     { name: "PostgreSQL", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/640px-Postgresql_elephant.svg.png" },
     { name: "Node.js", url: "https://i.imgur.com/Adm61QJ.png" },
     { name: "Express", url: "https://i.imgur.com/Dq95cEV.png" },
-    { name: "Jest", url: "https://i.imgur.com/Pbg8DoE.png" }
+    { name: "Sequelize", url: "https://i.imgur.com/0eC2xYN.png" },
+    { name: "Jest", url: "https://i.imgur.com/Pbg8DoE.png" },
+    { name: "MongoDB", url: "https://i.imgur.com/O4wgLU1.png" },
   ],
   [
     { name: "Java", url: "https://i.imgur.com/L5tCbcL.png" },

@@ -37,7 +37,7 @@ const Navbar = () => {
         <ul className={`shadow-md nr:shadow-none dark:bg-gray-700 dark:nr:bg-gray-800 nr:flex nr:items-center md:pb-0 pb-6 md:pt-0 pt-2 absolute nr:static bg-white nr:z-auto z-[-1] left-0 w-full nr:w-auto nr:pl-0 pl-9 transition-all duration-250 ease-in ${open ? 'top-16' : 'top-[-490px]'}`}>
           {
             Links.map((link) => (
-              <li key={link.name} className='nr:ml-7 text-lg nr:my-0 my-4'>
+              <li key={link.name} className='nr:ml-7 text-lg nr:my-0 my-3.5'>
                 <a href={link.link} onClick={() => setOpen(!open)} className='text-gray-800 dark:text-white dark:hover:text-gray-400 hover:text-gray-400 duration-500 '>
                   <code className='text-base'>{`<${link.name}/>`}</code>
                 </a>
@@ -47,7 +47,7 @@ const Navbar = () => {
           <LanguageButton/>
           {
             SocialMedia.map((link) => (
-              <li key={link.name} className='md:hidden md:ml-7 md:my-0 my-4'>
+              <li key={link.name} className='md:hidden md:ml-7 md:my-0 my-3.5'>
                 <a href={link.link} className='text-gray-800 dark:text-white dark:hover:text-gray-400 hover:text-gray-400 duration-500 flex text-xl'>
                   <SocialMediaLogo socialMediaName={link.name}/>
                   <code className='text-base ml-3'>{`<${link.name}/>`}</code>

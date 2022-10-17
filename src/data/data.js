@@ -53,6 +53,21 @@ const data = {
         ]
       },
       {
+        "title": "MOVIE API",
+        "projectUrl": [
+          "https://github.com/pieropr2k/Disney-API",
+          "https://disney-api-production.up.railway.app/api/movies"
+        ],
+        "imgUrl": "https://i.imgur.com/jaJxIzy.png",
+        "isDeployed": true,
+        "tools": [
+          "NodeJS",
+          "Express",
+          "PostgreSQL",       
+          "Sequelize",       
+        ]
+      },
+      {
         "title": "MERN PHONEBOOK",
         "projectUrl": [
           "https://github.com/pieropr2k/fullstackopen-part3",
