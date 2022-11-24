@@ -58,7 +58,7 @@ const PortfolioContainer = () => {
         <PortfolioSectionDiv sectionIndex={5} titleName={t('projects.title')} sectionID={'projects'}>
           <p>{t('projects.description_first')}</p>
           <ProyectsDiv />
-          <p className='mt-6 mb-4'>{t('edu.descriptionCV')}</p>
+          <p className='mt-6 mb-4'>{t('projects.description_below')}</p>
           <PortfolioButton title={t('projects.button')} url={'https://github.com/pieropr2k'} classDiv='w-40' isGithubLogo={true}/>
         </PortfolioSectionDiv>
 

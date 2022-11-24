@@ -99,7 +99,7 @@
     "title": "Projects",
     "tech": "Technologies:",
     "description_first": "These are some of my best projects.",
-    "description_below": "If you wanna see more projects, only click at the button below",
+    "description_below": "If you wanna see more projects, only click at the button below:",
     "button": "More projects",
     "projectsLevelsTitle": ["Frontend", "Backend", "Extra"],
     "projectsLevelsDescription": ["These are some functional frontend projects I’ve made.", "These are some projects that involve Testing, SQL and API development.", "These are some projects for beyond web development."]

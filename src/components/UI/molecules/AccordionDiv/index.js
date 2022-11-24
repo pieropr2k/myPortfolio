@@ -9,12 +9,13 @@ const programmingSkills = [
     { name: "HTML", url: "https://i.imgur.com/2wXTK3p.png" },
     { name: "CSS", url: "https://i.imgur.com/k5cd2Ib.png" },
     { name: "Javascript", url: "https://i.imgur.com/EG6ivkS.png" },
-    { name: "React JS", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/React.svg/1200px-React.svg.png" },
+    { name: "React JS", url: "https://i.imgur.com/NA4fUeG.png" },
+    { name: "Redux", url: "https://i.imgur.com/QS2SH20.png" },
     { name: "Cypress", url: "https://iconape.com/wp-content/files/gj/370774/svg/370774.svg" },
     { name: "Tailwind", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/2048px-Tailwind_CSS_Logo.svg.png" }
   ],
   [
-    { name: "PostgreSQL", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/640px-Postgresql_elephant.svg.png" },
+    { name: "PostgreSQL", url: "https://i.imgur.com/IAGeYIl.png" },
     { name: "Node.js", url: "https://i.imgur.com/Adm61QJ.png" },
     { name: "Express", url: "https://i.imgur.com/Dq95cEV.png" },
     { name: "Sequelize", url: "https://i.imgur.com/0eC2xYN.png" },
@@ -22,6 +23,7 @@ const programmingSkills = [
     { name: "MongoDB", url: "https://i.imgur.com/O4wgLU1.png" },
   ],
   [
+    { name: "Typescript", url: "https://i.imgur.com/QUwbe2o.png" },
     { name: "Java", url: "https://i.imgur.com/L5tCbcL.png" },
     { name: "R", url: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Rlogo.png" },
     { name: "Octave", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Gnu-octave-logo.svg/1024px-Gnu-octave-logo.svg.png" },
