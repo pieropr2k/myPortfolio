@@ -24,11 +24,11 @@ const PortfolioContainer = () => {
               <p>{t('about.description1')}</p>
               <p className='mt-2'>{t('about.description2')}</p>
               <ul className="about-me-list text-base dark:text-green-400 mt-4">
-                <li>Octave</li>
+                <li>Flutter</li>
                 <li>Javascript</li>
                 <li>Node.js</li>
                 <li>ReactJS</li>
-                <li>Java</li>
+                <li>Python</li>
               </ul>
             </div>
             <div className="about-me-image self-center mb-6">

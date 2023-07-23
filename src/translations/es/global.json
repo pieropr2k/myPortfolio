@@ -12,7 +12,7 @@
   "intro": {
     "myname": "Hola, mi nombre es:",
     "subtitle": "Construyo cosas en la web.",
-    "description": "Soy un estudiante de Ciencia de la Computación que reside en Lima, Peru de la Universidad Nacional de Ingenieria. Soy desarrollador web desde el 2020 y me considero una persona autodidacta.",
+    "description": "Soy un estudiante de Ciencia de la Computación que reside en Lima, Peru de la Universidad Nacional de Ingenieria. Soy desarrollador web desde el 2020 y tambien me dedico a crear aplicaciones movil.",
     "button": "Ponte en contacto"
   },
   "about": {
@@ -30,7 +30,7 @@
       },
       {
         "title": "Programación",
-        "description": "La programación tiene mucho potencial, y me interesan bastante los temas de Data Science y el desarrollo de Blockchain."
+        "description": "Me dedico al desarrollo de software en la web y tambien de manera movil, adicionalmente me interesa el mundo del Data Science."
       },
       {
         "title": "Finanzas",
@@ -55,13 +55,13 @@
     "description_first": "Estos son los cursos con los cuales me he capacitado. Pueden acceder a ellos con los links que estoy dejando.",
     "edu": [
       {
-        "educationTime": "2022-act",
-        "educationTitle": "OpenBootcamp",
-        "educationCareer": "Curso de Django",
+        "educationTime": "2022-2023",
+        "educationTitle": "Fullstackopen",
+        "educationCareer": "Typescript",
         "educationDescription": [
-          "En este Bootcamp de España, actualmente estoy aprendiendo Django. Este bootcamp es muy bueno y es gratis."
+          "En este curso, aprendí el lenguaje de programacion TypeScript y gané experiencia del uso de este lenguaje en desarrollo web enfocado en la parte de frontend y en el servidor. Además, he fortalecido mis habilidades en la integración de TypeScript con Redux para una gestión de estado eficiente mediante el proyecto del curso."
         ],
-        "educationURL": ["Enlace: ", "https://open-bootcamp.com/"]
+        "educationURL": ["Link: ", "https://fullstackopen.com/en/part9"]
       },
       {
         "educationTime": "2022-act",
@@ -91,7 +91,7 @@
         "educationURL": []
       }
     ],
-    "descriptionCV": "Si quieres ver mi CV, solo has clic aquí en el boton de abajo:",
+    "descriptionCV": "Si deseas ver mi CV, solo has clic aquí en el boton de abajo:",
     "button": "Descargar CV",
     "CV_EN": false
   },
@@ -99,7 +99,7 @@
     "title": "Proyectos",
     "tech": "Tecnologías:",
     "description_first": "Estos son algunos de mis mejores proyectos.",
-    "description_below": "Si quieres ver más proyectos, solo haz clic en el botón de abajo:",
+    "description_below": "Si deseas ver más proyectos, solo haz clic en el botón de abajo:",
     "button": "Más proyectos",
     "projectsLevelsTitle": ["Frontend", "Backend", "Extra"],
     "projectsLevelsDescription": ["Estos son algunos proyectos funcionales que hice en el lado del frontend.", "Estos son algunos proyectos que involucran Testing, SQL y desarrollo de API’s.", "Estos son algunos proyectos mas allá del desarrollo web."]
@@ -107,13 +107,13 @@
   "skills": {
     "title": "Habilidades",
     "description": "Siempre estoy mejorando mis habilidades de programación de manera constante, cada tecnología que aprendo la pongo en practica mediante proyectos. Estas son algunas habilidades que tengo:",
-    "front": "He estado trabajando por 2 años con estas tecnologías. Puedo hacer aplicaciones web funcionales con un diseño personalizado y responsive.",
+    "front": "He estado trabajando por 2 años con estas tecnologías. Puedo hacer aplicaciones web y movil funcionales con un diseño personalizado y responsive.",
     "back": "He estado trabajando con estos durante 1 año. Soy bueno en las consultas SQL.",
     "extra": "Estas son algunas tecnologías con las que he estado trabajando más allá del desarrollo web."
   },
   "contact": {
     "title": "Contacto",
-    "description": "Hoy en día estoy abierto a todo público. Si necesitas un servicio freelance estoy disponible, mi bandeja de entrada está abierta y puedo responder rápidamente. Solo haz clic en el botón de abajo para contactarme.",
+    "description": "Tengo el gusto de ofrecer mis servicios como programador freelance, y estoy disponible para atender cualquier proyecto que necesites. Mi bandeja de entrada está siempre abierta, y me aseguraré de responder con prontitud a tus consultas y requerimientos. Haz clic en el botón de abajo para iniciar una conversación y comenzar a dar vida a tus ideas:",
     "button": "Contáctame"
   },
   "footer": {

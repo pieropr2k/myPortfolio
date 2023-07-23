@@ -6,13 +6,14 @@ import './index.css';
 
 const programmingSkills = [
   [
-    { name: "HTML", url: "https://i.imgur.com/2wXTK3p.png" },
-    { name: "CSS", url: "https://i.imgur.com/k5cd2Ib.png" },
+    { name: "Flutter", url: "https://i.imgur.com/Vx3KBML.png" },
+    //{ name: "HTML", url: "https://i.imgur.com/2wXTK3p.png" },
+    { name: "HTML+CSS", url: "https://i.imgur.com/k5cd2Ib.png" },
     { name: "Javascript", url: "https://i.imgur.com/EG6ivkS.png" },
     { name: "React JS", url: "https://i.imgur.com/NA4fUeG.png" },
     { name: "Redux", url: "https://i.imgur.com/QS2SH20.png" },
     { name: "Cypress", url: "https://iconape.com/wp-content/files/gj/370774/svg/370774.svg" },
-    { name: "Tailwind", url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/2048px-Tailwind_CSS_Logo.svg.png" }
+    { name: "Tailwind", url: "https://i.imgur.com/z1JAfkP.png" }
   ],
   [
     { name: "PostgreSQL", url: "https://i.imgur.com/IAGeYIl.png" },
@@ -23,6 +24,7 @@ const programmingSkills = [
     { name: "MongoDB", url: "https://i.imgur.com/O4wgLU1.png" },
   ],
   [
+    { name: "Dart", url: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dart-logo.png" },
     { name: "Typescript", url: "https://i.imgur.com/QUwbe2o.png" },
     { name: "Java", url: "https://i.imgur.com/L5tCbcL.png" },
     { name: "R", url: "https://upload.wikimedia.org/wikipedia/commons/c/c1/Rlogo.png" },

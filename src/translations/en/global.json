@@ -12,7 +12,7 @@
   "intro": {
     "myname": "Hi, my name is:",
     "subtitle": "I build things for the web.",
-    "description": "I’m a Computer Science student from the Universidad Nacional de Ingenieria based in Lima, Peru. I'm web developer since 2020 and I consider myself a self taught person.",
+    "description": "I am a Computer Science student from the National University of Engineering based in Lima, Peru. I'm web developer since 2020, and I also develop mobile applications.",
     "button": "Get in touch"
   },
   "about": {
@@ -30,7 +30,7 @@
       },
       {
         "title": "Programming",
-        "description": "Programming has a lot of potential, and I'm interested in Data Science topics and Blockchain development."
+        "description": "I am a developer experienced in web and mobile software development, and I'm also interested in the Data Science field."
       },
       {
         "title": "Finance",
@@ -55,13 +55,13 @@
     "description_first": "These are courses which I have trained. You could access to them with the links that I’m leaving.",
     "edu": [
       {
-        "educationTime": "2022-now",
-        "educationTitle": "OpenBootcamp",
-        "educationCareer": "Django Course",
+        "educationTime": "2022-2023",
+        "educationTitle": "Fullstackopen",
+        "educationCareer": "Typescript",
         "educationDescription": [
-          "In this Spanish Bootcamp I'm currently learning Django. This bootcamp is amazing and is free."
+          "In this course I've learn about the Typescript language and I've gained expertise in using this language for web development on both frontend and server. Additionally, I've strengthened my skills in integrating TypeScript with Redux for efficient state management in projects."
         ],
-        "educationURL": ["Link: ", "https://open-bootcamp.com/"]
+        "educationURL": ["Link: ", "https://fullstackopen.com/en/part9"]
       },
       {
         "educationTime": "2022-now",
@@ -107,13 +107,13 @@
   "skills": {
     "title": "Skills",
     "description": "I am always improving my programming skills, every technology I learn I put into practice through projects. These are some skills I have:",
-    "front": "I've been working with these technologies for the past 2 years. I'm able to do personalized and functional responsive web-apps.",
+    "front": "I've been working with these technologies for the past 2 years. I'm able to do personalized and functional responsive mobile and web-apps.",
     "back": "I've been working with these technologies for around 1 year. I'm good at SQL queries.",
     "extra": "There are some technologies I've been working with beyond the web development."
   },
   "contact": {
     "title": "Contact",
-    "description": "Nowadays I'm open to all of you. If you need a freelance service I'm available too, my imbox is open and I'm able to answer fast. Only click on the button below to contact me:",
+    "description": "I am pleased to offer my services as a freelance programmer, and I am available to take on any project you may need. My inbox is always open, and I will ensure to respond promptly to your inquiries and requirements. Click the button below to start a conversation and bring your ideas to life:",
     "button": "Contact me"
   },
   "footer": {
