@@ -12,7 +12,7 @@
   "intro": {
     "myname": "Hola, mi nombre es:",
     "subtitle": "Construyo cosas en la web.",
-    "description": "Soy un estudiante de Ciencia de la Computación que reside en Lima, Peru de la Universidad Nacional de Ingenieria. Soy desarrollador web desde el 2020 y tambien me dedico a crear aplicaciones moviles.",
+    "description": "Soy un estudiante de Ciencia de la Computación que reside en Lima, Peru de la Universidad Nacional de Ingenieria. Soy desarrollador web desde el 2020 y tambien me dedico a crear aplicaciones móviles.",
     "button": "Ponte en contacto"
   },
   "about": {
@@ -30,7 +30,7 @@
       },
       {
         "title": "Programación",
-        "description": "Me dedico al desarrollo de software en la web y tambien de manera movil, adicionalmente me interesa el mundo del Data Science."
+        "description": "Me dedico al desarrollo de software en la web y tambien de manera móvil, adicionalmente me interesa el mundo del Data Science."
       },
       {
         "title": "Finanzas",
@@ -107,7 +107,7 @@
   "skills": {
     "title": "Habilidades",
     "description": "Siempre estoy mejorando mis habilidades de programación de manera constante, cada tecnología que aprendo la pongo en practica mediante proyectos. Estas son algunas habilidades que tengo:",
-    "front": "He estado trabajando por 2 años con estas tecnologías. Puedo hacer aplicaciones web y movil funcionales con un diseño personalizado y responsive.",
+    "front": "He estado trabajando por 2 años con estas tecnologías. Puedo hacer aplicaciones web y móviles funcionales con un diseño personalizado y responsive.",
     "back": "He estado trabajando con estos durante 1 año. Soy bueno en las consultas SQL.",
     "extra": "Estas son algunas tecnologías con las que he estado trabajando más allá del desarrollo web."
   },
