@@ -25,6 +25,32 @@ const data = {
         "tools": [
           "Java"
         ]
+      },
+      {
+        "title": "2023 GOALS TRACKER",
+        "projectUrl": [
+          "https://github.com/pieropr2k/2023-goals-CRUD"
+        ],
+        "imgUrl": "https://i.imgur.com/IBrK3Rx.jpg",
+        "isDeployed": false,
+        "tools": [
+          "Flutter",
+          "Provider",
+          "SQFLite",
+        ]
+      },
+      {
+        "title": "GYM REPS TRACKER",
+        "projectUrl": [
+          "https://github.com/pieropr2k/2023-goals-CRUD"
+        ],
+        "imgUrl": "https://i.imgur.com/TPdguFD.jpg",
+        "isDeployed": false,
+        "tools": [
+          "Flutter",
+          "Provider",
+          "SQFLite",
+        ]
       }
     ],
     [
